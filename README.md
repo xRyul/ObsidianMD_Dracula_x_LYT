@@ -20,3 +20,18 @@ A mix of LYT Mode (https://github.com/nickmilo/LYT-Mode) and Dracula (https://gi
 4. Switch to Default Obsidian Theme. Settings > Appearance > Themes > Manage > activate the Default theme.
 5. Select Dark Mode. Settings > Appearance > Base theme: Dark. Or <kbd>CMD+P</kbd> , type "dark" then <kbd>ENTER</kbd>.
 6. Activate the snippet. Settings > Appearance > enable the toggle "LYTDracula"
+
+## Changing heading sizes
+
+To change the size of H1-H6 headings, edit the CSS variables `--h1-size` through `--h6-size` in the `:root` block of `obsidian.css` (or your renamed snippet). Set them all to the same value for a uniform medium size, for example:
+
+    :root {
+        --h1-size: var(--font-text-size);
+        --h2-size: var(--font-text-size);
+        --h3-size: var(--font-text-size);
+        --h4-size: var(--font-text-size);
+        --h5-size: var(--font-text-size);
+        --h6-size: var(--font-text-size);
+    }
+
+Save the snippet and refresh Obsidian.
