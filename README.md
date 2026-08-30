@@ -1,3 +1,5 @@
+
+
 # Dracula + LYT
 <img src="https://github.com/xRyul/ObsidianMD_LYT_Dracula_Theme/blob/main/Overview.jpg" width="1500">
 
@@ -14,7 +16,7 @@ A mix of LYT Mode (https://github.com/nickmilo/LYT-Mode) and Dracula (https://gi
 <img src="https://github.com/xRyul/ObsidianMD_LYT_Dracula_Theme/blob/main/Images/Heading.jpg" width="506">
 
 ## How to install
-1. Download obsidian.css file from Github repo. Feel free to rename it to somethig what you can recognise later e.g. LYTDracula.css
+1. Download obsidian.css file from Github repo. Feel free to rename it to something what you can recognise later e.g. LYTDracula.css
 2. Drop LYTDracula.css into `~/vault/.obsidian/snippets/`
 3. Open Obsidian
 4. Switch to Default Obsidian Theme. Settings > Appearance > Themes > Manage > activate the Default theme.
